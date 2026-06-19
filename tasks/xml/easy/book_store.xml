@@ -1,3 +1,144 @@
 <!-- XML - Easy -->
 
 <!-- TODO: Create an XML Representation of a Bookstore -->
+<bookstore>
+    <book>
+        <title>The Master and Margarita</title>
+        <author>Mikhail Bulgakov</author>
+        <year>1967</year>
+        <price>14.99</price>
+    </book>
+
+    <book>
+        <title>Blindness</title>
+        <author>José Saramago</author>
+        <year>1995</year>
+        <price>13.50</price>
+    </book>
+
+    <book>
+        <title>Stoner</title>
+        <author>John Williams</author>
+        <year>1965</year>
+        <price>11.99</price>
+    </book>
+
+    <book>
+        <title>The Name of the Rose</title>
+        <author>Umberto Eco</author>
+        <year>1980</year>
+        <price>15.75</price>
+    </book>
+
+    <book>
+        <title>Life: A User's Manual</title>
+        <author>Georges Perec</author>
+        <year>1978</year>
+        <price>17.25</price>
+    </book>
+
+    <book>
+        <title>Auto-da-Fé</title>
+        <author>Elias Canetti</author>
+        <year>1935</year>
+        <price>12.99</price>
+    </book>
+
+    <book>
+        <title>The Hearing Trumpet</title>
+        <author>Leonora Carrington</author>
+        <year>1974</year>
+        <price>10.95</price>
+    </book>
+
+    <book>
+        <title>Pedro Páramo</title>
+        <author>Juan Rulfo</author>
+        <year>1955</year>
+        <price>9.50</price>
+    </book>
+
+    <book>
+        <title>Season of Migration to the North</title>
+        <author>Tayeb Salih</author>
+        <year>1966</year>
+        <price>11.49</price>
+    </book>
+
+    <book>
+        <title>The Tartar Steppe</title>
+        <author>Dino Buzzati</author>
+        <year>1940</year>
+        <price>13.25</price>
+    </book>
+
+    <book>
+        <title>Satantango</title>
+        <author>László Krasznahorkai</author>
+        <year>1985</year>
+        <price>16.99</price>
+    </book>
+
+    <book>
+        <title>The Obscene Bird of Night</title>
+        <author>José Donoso</author>
+        <year>1970</year>
+        <price>18.00</price>
+    </book>
+
+    <book>
+        <title>The Employees</title>
+        <author>Olga Ravn</author>
+        <year>2018</year>
+        <price>12.75</price>
+    </book>
+
+    <book>
+        <title>Drive Your Plow Over the Bones of the Dead</title>
+        <author>Olga Tokarczuk</author>
+        <year>2009</year>
+        <price>14.20</price>
+    </book>
+
+    <book>
+        <title>Ice</title>
+        <author>Anna Kavan</author>
+        <year>1967</year>
+        <price>11.89</price>
+    </book>
+
+    <book>
+        <title>The Palm-Wine Drinkard</title>
+        <author>Amos Tutuola</author>
+        <year>1952</year>
+        <price>9.99</price>
+    </book>
+
+    <book>
+        <title>Ficciones</title>
+        <author>Jorge Luis Borges</author>
+        <year>1944</year>
+        <price>13.99</price>
+    </book>
+
+    <book>
+        <title>The Invention of Morel</title>
+        <author>Adolfo Bioy Casares</author>
+        <year>1940</year>
+        <price>10.50</price>
+    </book>
+
+    <book>
+        <title>The Man Who Loved Children</title>
+        <author>Christina Stead</author>
+        <year>1940</year>
+        <price>12.25</price>
+    </book>
+
+    <book>
+        <title>The Book of Disquiet</title>
+        <author>Fernando Pessoa</author>
+        <year>1982</year>
+        <price>15.00</price>
+    </book>
+</bookstore>
